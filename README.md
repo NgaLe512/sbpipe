@@ -17,7 +17,7 @@
     tar czf sbpipe.tgz *.ko tests/sbtest run_tests.sh
 
 ## 3. Khởi động QEMU 
-    qemu-system-x86_64 -m 2048 -smp 4 \
+    qemu-system-x86_64 -m 2048 -smp 2 \
       -kernel ~/linux-5.15.163/arch/x86/boot/bzImage \
       -drive file=$HOME/rootfs.img,format=raw,if=virtio \
       -append "root=/dev/vda rw console=ttyS0" \
