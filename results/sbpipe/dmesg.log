@@ -1,0 +1,6 @@
+[  140.673581] sbpipe: loading out-of-tree module taints kernel.
+[  140.677989] sbpipe: major 248, capacity 4096
+[  214.635409] sbpipe: unloaded
+[  214.745489] sbpipe: major 248, capacity 100
+[  215.874322] sbpipe: unloaded
+[  215.899903] sbpipe: capacity phải thuộc [64, 16777216]

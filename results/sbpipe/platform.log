@@ -1,0 +1,4 @@
+uname -r: 5.15.163-edu
+arch: x86_64   CPU: 2
+module: sbpipe.ko
+Mon Dec 21 10:16:57 UTC 2026

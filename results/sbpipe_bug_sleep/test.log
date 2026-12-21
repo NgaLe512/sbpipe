@@ -1,0 +1,27 @@
+TC01 PASS node_tu_dong
+TC02 PASS hai_thiet_bi_doc_lap
+TC03 PASS lseek_ESPIPE
+TC04 PASS doc_FIFO_va_xoa
+TC05 PASS ring_quay_vong
+    quá 15 s (treo/deadlock)
+TC06 FAIL read_ngu_cho_du_lieu
+    quá 15 s (treo/deadlock)
+TC07 FAIL read_EOF
+TC08 PASS write_mot_phan
+    quá 15 s (treo/deadlock)
+TC09 FAIL write_ngu_khi_day
+    quá 15 s (treo/deadlock)
+TC10 FAIL write_64_nguyen_tu
+TC11 PASS O_NONBLOCK
+TC12 PASS signal
+TC13 PASS EFAULT
+TC14 PASS poll
+    quá 120 s (treo/deadlock)
+TC15 FAIL stress_ban_ghi_4W4R
+    quá 120 s (treo/deadlock)
+TC16 FAIL stress_byte_2_thiet_bi
+rmmod: ERROR: Module sbpipe_bug_sleep is in use
+TC17 PASS rmmod_va_don_dep
+TC18 PASS tham_so_capacity
+TC19 PASS dmesg_sach
+Tổng: 19, không đạt: 6

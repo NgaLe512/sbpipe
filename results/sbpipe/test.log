@@ -1,0 +1,23 @@
+TC01 PASS node_tu_dong
+TC02 PASS hai_thiet_bi_doc_lap
+TC03 PASS lseek_ESPIPE
+TC04 PASS doc_FIFO_va_xoa
+TC05 PASS ring_quay_vong
+TC06 PASS read_ngu_cho_du_lieu
+TC07 PASS read_EOF
+TC08 PASS write_mot_phan
+TC09 PASS write_ngu_khi_day
+TC10 PASS write_64_nguyen_tu
+TC11 PASS O_NONBLOCK
+TC12 PASS signal
+TC13 PASS EFAULT
+TC14 PASS poll
+    60 s: ghi 13454110 bản ghi, đọc 13454110, mất 0, trùng 0, hỏng 0
+TC15 PASS stress_ban_ghi_4W4R
+    ghi 1201684271 byte, sai lệch 0, lẫn thiết bị 0
+TC16 PASS stress_byte_2_thiet_bi
+rmmod: ERROR: Module sbpipe is in use
+TC17 PASS rmmod_va_don_dep
+TC18 PASS tham_so_capacity
+TC19 PASS dmesg_sach
+Tổng: 19, không đạt: 0

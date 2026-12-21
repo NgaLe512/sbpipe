@@ -1,0 +1,5 @@
+[  840.004632] sbpipe: major 248, capacity 4096
+[  914.035398] sbpipe: unloaded
+[  914.187618] sbpipe: major 248, capacity 100
+[  915.308812] sbpipe: unloaded
+[  915.330886] sbpipe: capacity phải thuộc [64, 16777216]

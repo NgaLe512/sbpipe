@@ -1,0 +1,4 @@
+uname -r: 5.15.163-edu
+arch: x86_64   CPU: 2
+module: sbpipe_bug_nolock.ko
+Mon Dec 21 10:28:36 UTC 2026

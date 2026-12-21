@@ -1,0 +1,25 @@
+TC01 PASS node_tu_dong
+TC02 PASS hai_thiet_bi_doc_lap
+TC03 PASS lseek_ESPIPE
+TC04 PASS doc_FIFO_va_xoa
+TC05 PASS ring_quay_vong
+TC06 PASS read_ngu_cho_du_lieu
+TC07 PASS read_EOF
+TC08 PASS write_mot_phan
+TC09 PASS write_ngu_khi_day
+TC10 PASS write_64_nguyen_tu
+TC11 PASS O_NONBLOCK
+TC12 PASS signal
+TC13 PASS EFAULT
+TC14 PASS poll
+    60 s: ghi 1755269 bản ghi, đọc 1755272, mất 256152, trùng 256133, hỏng 22
+    CHECK sai: total && !lost && !atomic_load(&ndup) && !atomic_load(&nbad) (dòng 447, errno=0 Success)
+TC15 FAIL stress_ban_ghi_4W4R
+    ghi 698668009 byte, sai lệch 28975195, lẫn thiết bị 0
+    CHECK sai: total && !diff && !atomic_load(&foreign) (dòng 524, errno=0 Success)
+TC16 FAIL stress_byte_2_thiet_bi
+rmmod: ERROR: Module sbpipe_bug_nolock is in use
+TC17 PASS rmmod_va_don_dep
+TC18 PASS tham_so_capacity
+TC19 PASS dmesg_sach
+Tổng: 19, không đạt: 2
